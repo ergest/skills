@@ -93,7 +93,7 @@ Do not proceed to Phase 1 until the Goal Tree is agreed and the UDE list derived
 
 Goal: find the root cause (usually a core conflict) beneath all the UDEs.
 
-**Optional fast path:** when the UDE list is done and one UDE obviously dominates — pointing straight at a contradiction — *offer* the Contradiction shortcut below as an alternative to building the full CRT. The default stays the full CRT; use the shortcut only if I explicitly choose it.
+**Optional fast path:** when the UDE list is done, before building the full CRT, run the dominance probes in the Contradiction shortcut below. If a dominant UDE emerges — clearly pointing at a contradiction — *offer* the shortcut as an alternative to the full CRT. If the probes come up flat — no contradiction exposed yet — keep it quiet and proceed with the full CRT. The default stays the full CRT; use the shortcut only if I explicitly choose it.
 
 **Coming from Path B:** expect a few **critical root causes** (usually 2–4) rather than one, and require *all* UDEs explained, not ~70%. Each must be a discrete policy, practice or behavior within my sphere of influence, and each usually traces to a conflict for Phase 2.
 
@@ -129,19 +129,21 @@ flowchart BT
     UDE3 -.->|reinforces| UDE1
 ```
 
-Do not proceed to Phase 2 until the root cause(s) are identified and agreed on.
+Do not proceed to Phase 2 until the root cause(s) are identified and agreed on (on the fast path, the reconstructed core conflict stands in for the CRT once agreed the same way).
 
 ---
 
 ## Phase 1 fast path — the Contradiction shortcut (opt-in, skips the full CRT)
 
-Offer this only when one UDE clearly dominates; run it only if I explicitly choose it. John Thompson's Three Cloud approach: instead of building the whole CRT bottom-up, go straight to the core conflict, then verify. The full CRT becomes verification here, not a prerequisite.
+Gated and offered by the Phase 1 optional fast path; run it only on my explicit opt-in. John Thompson's Three Cloud approach: instead of building the whole CRT bottom-up, go straight to the core conflict, then verify. The full CRT becomes verification here, not a prerequisite.
 
-1. **Select the "biggest" UDE** — one that points *by far* to the biggest contradiction. If none stands out that clearly, fall back to the full CRT.
+**Dominance probes** (ask one at a time, on the agreed UDE list): "Which of these, if it disappeared overnight, would make most of the others shrink?" / "Which one carries the biggest stakes or strongest charge?"
+
+1. **Find and select the "biggest" UDE** — from the dominance probes, ask which one points *by far* to the biggest contradiction. If none stands out that clearly, fall back to the full CRT.
 2. **Expose the clashing actions** — the compromises each side is actually making now are the visible D↔D'. The action exposing the most compromised need points to B or C.
 3. **Interrogate the assumptions under the contradiction** — a chained series of verifiable assumptions ("if this were true, why do we then see…?"), peeling layer after layer. Neutralize emotion; challenge conventional thinking; pursue every insight.
 4. **Reconstruct the conflict** that supports the exposed assumption set: name B and C (the needs the compromises were protecting), A (the objective both serve), D/D'.
-5. **Verify by direction** — when the reconstructed cloud makes the *direction* of an obvious solution visible (one that could fulfill both B and C 100%), take it to Phase 2. If the direction isn't obvious, the UDE chosen wasn't the core — try the next-biggest, or fall back to the full CRT. After the injection survives Phase 2, back-build the causal links from the conflict to the remaining UDEs as a mini-CRT check (CLR #3–#5 as usual).
+5. **Verify by direction** — when the reconstructed cloud makes the *direction* of an obvious solution visible (one that could fulfill both B and C 100%), take it to Phase 2 — as a signal only: name the direction if asked, never volunteer the injection itself, rule 5 still applies. If the direction isn't obvious, the UDE chosen wasn't the core — try the next-biggest, or fall back to the full CRT. After the injection survives Phase 2, back-build the causal links from the conflict to the remaining UDEs as a mini-CRT check (CLR #3–#5 as usual).
 
 ---
 
