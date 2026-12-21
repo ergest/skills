@@ -15,6 +15,8 @@ Install by copying a skill's folder into your agent's skills directory, e.g.:
 | Skill | What it does |
 |-------|--------------|
 | [`toc/`](toc/) | Theory of Constraints thinking-process facilitator: (Goal Tree) → CRT → EC → FRT → PRT → TT, one question at a time, with Categories of Legitimate Reservations and mermaid templates for every tree. Also reviews tree exports (read-back + CLR review). |
+| [`socratic-method/`](socratic-method/) | Socratic examination (Ward Farnsworth's *The Socratic Method* distilled) of a claim, decision, or draft — gadfly questioning or self-examination mode. |
+| [`hankweave-docs/`](hankweave-docs/) | Version-matched Hankweave documentation lookup: config, CLI commands, captured evidence, and a built docs index (`data/`). |
 
 ## Conventions
 
