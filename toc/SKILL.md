@@ -284,7 +284,7 @@ Use when I paste a tree built outside this session (e.g. a CRT Builder export �
 
 **Close-out.** Summarize: connections reviewed (count); reservations raised / resolved / accepted (one line per accepted change); structural observations on the whole tree; recommended next actions. Save the flag list and this summary to the working document.
 
-**Iterating.** After revisions, re-run R1 only on changed branches. On re-reviews skip read-back — apply CLR directly to the connections I list. Time-limited: keep R2 to flagged items only. Large tree: suggest natural breaking points.
+**Iterating.** After revisions, re-run R1 only on changed branches. On re-reviews skip read-back — apply CLR directly to the connections I list. Time-limited: keep R2 to flagged items only. Large tree: suggest natural breaking points. Pacing guide: a 10–15 UDE tree runs R1 in ~3–5 exchanges (one per cluster); size the session to what's left.
 
 ---
 
@@ -292,13 +292,13 @@ Use when I paste a tree built outside this session (e.g. a CRT Builder export �
 
 | # | Reservation | The Question | Level |
 |---|-------------|--------------|-------|
-| 1 | Clarity | Do I understand what's being claimed? | 1 |
+| 1 | Clarity | Is it claimed as a complete condition — not an action, not vague? | 1 |
 | 2 | Entity Existence | Does this condition actually exist in reality? | 2 |
 | 3 | Causality Existence | Does this cause actually produce this effect? | 2 |
-| 4 | Cause Insufficiency | Is this cause alone sufficient, or does something else need to be present? | 3 |
+| 4 | Cause Insufficiency | Is this cause (or AND-junction group) alone sufficient to produce the effect? | 3 |
 | 5 | Additional Cause | Is there another equally significant independent cause? | 3 |
 | 6 | Cause-Effect Reversal | Are cause and effect reversed? | 3 |
-| 7 | Predicted Effect | If this cause were real, what else would we observe — and is it present? | 3 |
+| 7 | Predicted Effect | If this cause exists, does it predict other effects that should be shown but aren't? | 3 |
 | 8 | Tautology | Is the cause just a restatement of the effect in different words? | 3 |
 
 ---
